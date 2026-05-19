@@ -5,7 +5,7 @@ and examples in several formats based on my own *keymap.toml* file.
 
 This started out as an sequel to my
 [Helix Cheat Sheet](https://github.com/wrwetzel/Helix-Cheat-Sheet) based on the default *keymap.toml*
-file shipped with Yazi. It quickly realized that approach was not useful, that I had significantly modified
+file shipped with Yazi. I quickly realized that approach was not useful, that I had significantly modified
 my *keymap.toml* file to my own preferences and others will certainly do likewise though with their own *keymap.toml*,
 not mine. That
 led to a tool to build a custom cheat sheet from your own *keymap.toml* file, which is obtained from ```~/.config/yazi/keymap.toml```.
