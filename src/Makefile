@@ -16,7 +16,7 @@
 # Keymap_Source = /home/wrw/Dropbox/Config/yazi/keymap.toml
 
 Keymap_Source_Local = ~/.config/yazi/keymap.toml
-Keymap_Source_Default = ./keymap-local.toml
+Keymap_Source_Default = ./keymap-default.toml
 Keymap = Keymap.temp.toml                       # this contains one of the two above
 
 Typst_Source = Bills-Yazi-Cheat-Sheet.typ   # Output of parse_keymap.py, input to typst.
@@ -24,13 +24,13 @@ ORoot =  Bills-Yazi-Cheat-Sheet
 
 # ---------------------------------------------------------------------------
 
-all_default: default tests_default readme dist dist-auto-fit
-
-all_local: local tests_local readme dist dist-auto-fit
-
-tests_default: default one booklet a4 poster split
+all_local: local tests_local readme dist dist-auto-fit               
 
 tests_local: local one booklet a4 poster split
+
+all_default: default tests_default readme dist dist-auto-fit
+
+tests_default: default one booklet a4 poster split
 
 default:
 + cp $(Keymap_Source_Default) $(Keymap)
@@ -67,10 +67,10 @@ keymap-example:
 
 # ------------------------------------------------------
 
-dist: default
+dist: local
 + Build-Fixed.fish
 
-dist-auto-fit: default
+dist-auto-fit: local
 + Build-Auto-Fit.py --sample-poster
 
 # ------------------------------------------------------

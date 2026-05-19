@@ -15,7 +15,7 @@
 = Introduction
 #Comment[
 This cheat sheet generated automatically by _parse_keymap.py_ from your
-_keymap.toml_ file or a local keymap file.  The organization of
+_keymap.toml_ file or a default keymap file in the _src_ directory.  The organization of
 the sections hierarchy follows the organization of the
 keymap file.  Section names _mgr_, _tasks_, _spot_, etc. are taken from
 the content of square brackets are are reserved words specific to _yazi_.
@@ -23,13 +23,12 @@ Sub-section and sub-sub-section names are introduced by comments (\#, \#\# respe
 Comments starting with three slashes or visual separator
 lines of dashes are ignored.  You can rearrange your _keymap.toml_ file for your
 preferred organization by sub-section and sub-sub-section but you must keep the reserved words for sections.
-Navigation keys (_\<Up\>_, _\<Down\>_, etc.) are not shown when redundant with letter commands (_k_, _j_, etc.).
 ]
 
 == Metadata
 
 #Comment[
-- Document version: 1.0.1-beta, #today.display( "[day]-[month repr:short]-[year]" )
+- Document version: 1.0.0-beta, #today.display( "[day]-[month repr:short]-[year]" )
 - Based on #link( "https://github.com/sxyazi/yazi" )[Yazi version: 26.1.22]
 - Built with #link( "https://typst.app/" )[Typst version: #sys.version]
 - Keymap source: /home/wrw/.config/yazi/keymap.toml
